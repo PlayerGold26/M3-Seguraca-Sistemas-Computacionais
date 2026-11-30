@@ -1,0 +1,12 @@
+segredos.json
+evidencias/ids_*.json
+**/evidencias/*.json
+**/evidencias/*.txt
+**/evidencias/*.har
+tokens.json
+device.json
+refresh.json
+introspect.json
+userinfo*.json
+device_tokens.json
+__pycache__/
